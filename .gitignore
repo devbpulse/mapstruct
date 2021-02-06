@@ -25,3 +25,5 @@ test-output
 .DS_Store
 checkstyle.cache
 .flattened-pom.xml
+config.bat
+node_modules
